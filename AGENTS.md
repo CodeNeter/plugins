@@ -1,6 +1,6 @@
 # Adding a plugin to this catalog
 
-These steps are for agents and contributors adding or updating a listing. Read [README.md](README.md) for the index format first. Everything here happens in this repository: CodeNeter Desktop reads the index at runtime, so a routine listing never needs an app change or an app test.
+These steps are for agents and contributors adding or updating a listing. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the index format first. Everything here happens in this repository: CodeNeter Desktop reads the index at runtime, so a routine listing never needs an app change or an app test.
 
 ## Steps
 
