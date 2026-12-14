@@ -21,3 +21,5 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 The Slack name and the remote service at https://mcp.slack.com/mcp belong to Slack. This adapter is not a package published by Slack.
+
+assets/logo.svg contains the Slack mark's path data from devicon (https://github.com/devicons/devicon), Copyright (c) 2015 konpa, used under the same MIT License text above.

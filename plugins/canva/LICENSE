@@ -21,3 +21,5 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 The Canva name and the remote service at https://mcp.canva.com/mcp belong to Canva. This adapter is not a package published by Canva.
+
+assets/logo.svg contains Canva's official icon from its brand guidelines (https://www.canva.dev/docs/connect/guidelines/brand/), unaltered, on a white tile. The icon is a Canva trademark and is not covered by the MIT License above.
