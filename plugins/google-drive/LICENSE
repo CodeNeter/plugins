@@ -21,3 +21,5 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 The Google Drive name and the remote service at https://drivemcp.googleapis.com/mcp/v1 belong to Google. This adapter is not a package published by Google.
+
+assets/logo.svg contains Google's official Google Drive icon from its Workspace branding page (https://knowledge.workspace.google.com/admin/getting-started/brand-your-internal-communications-with-google-workspace), unaltered, on a white tile. The icon is a Google trademark and is not covered by the MIT License above.

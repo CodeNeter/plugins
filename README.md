@@ -72,8 +72,6 @@ The curated plugin catalog for CodeNeter Desktop. Each listing points at a revie
 
 The `codeneter.*` packages are thin adapters CodeNeter wrote, almost all for a provider's hosted server. Framelink is the exception: a community server for Figma that runs on your computer. The providers didn't publish any of them.
 
-Google hasn't finished reviewing CodeNeter's sign-in for Sheets, Docs, Slides, Calendar and Drive yet, so Google may show a warning or limit who can connect. You can connect with your own Google app instead.
-
 ## Install
 
 In CodeNeter Desktop, open **Plugins**. Desktop downloads this catalog from the `main` branch and looks for changes once a day. **Refresh** looks right away. Plugins you already installed stay as they are.
