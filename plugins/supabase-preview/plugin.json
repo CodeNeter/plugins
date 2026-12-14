@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "supabase-preview",
+  "version": "0.2.0",
+  "description": "CodeNeter preview adapter for Supabase's hosted MCP with provider-default tools and permissions. Supabase did not publish this package.",
+  "license": "MIT"
+}

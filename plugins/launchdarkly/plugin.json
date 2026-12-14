@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "launchdarkly",
+  "version": "0.1.0",
+  "description": "Use LaunchDarkly's hosted MCP server.",
+  "license": "MIT"
+}

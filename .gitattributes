@@ -1,0 +1,3 @@
+# Package pins are Git tree hashes, and Desktop and the validator hash the files on disk.
+# Keep line endings as committed so a Windows checkout hashes the same as everyone else's.
+* text=auto eol=lf

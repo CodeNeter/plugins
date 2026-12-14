@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "google-sheets",
+  "version": "0.2.0",
+  "description": "Read and edit spreadsheet ranges through Google's hosted Sheets MCP server.",
+  "license": "MIT"
+}

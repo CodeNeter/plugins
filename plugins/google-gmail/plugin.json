@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "google-gmail",
+  "version": "0.1.0",
+  "description": "Search and read mail, and change drafts, labels, and trash through Google's hosted Gmail MCP server.",
+  "license": "MIT"
+}

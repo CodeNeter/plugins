@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "notion-preview",
+  "version": "0.1.0",
+  "description": "CodeNeter preview adapter for Notion's hosted MCP. Notion did not publish this package.",
+  "license": "MIT"
+}

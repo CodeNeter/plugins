@@ -1,0 +1,1655 @@
+{
+  "name": "codeneter",
+  "owner": { "name": "CodeNeter", "url": "https://codeneter.com" },
+  "catalogVersion": 1,
+  "plugins": [
+    {
+      "id": "sentry.sentry",
+      "name": "Sentry",
+      "publisher": "Sentry",
+      "version": "1.4.6",
+      "description": "Set up Sentry, debug production issues, and configure application monitoring.",
+      "category": "Developer tools",
+      "longDescription": "Sentry's own plugin. Its skills cover setting up Sentry, instrumenting an app, creating alerts and debugging production issues, and it connects to Sentry's hosted MCP server after you sign in.",
+      "links": { "website": "https://sentry.io/" },
+      "icon": "assets/sentry.svg",
+      "source": "https://github.com/getsentry/agent-plugin",
+      "revision": "2eee4ec823972c222aae89c9213c64c056b64048",
+      "tree": "afd23a6476dee9320f48a3cb36fdd7132404e3b4",
+      "skills": [
+        "sentry-create-alert",
+        "sentry-debug-issue",
+        "sentry-fix-stack-traces",
+        "sentry-get-started",
+        "sentry-instrument",
+        "sentry-otel-exporter-setup",
+        "sentry-snapshots-cocoa"
+      ],
+      "servers": {
+        "sentry": "https://mcp.sentry.dev/mcp?utm_source=plugin"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.linear-preview",
+      "name": "Linear",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with Linear issues.",
+      "category": "Productivity",
+      "longDescription": "Work with Linear issues through Linear's hosted MCP server. You sign in with your Linear account in the browser.",
+      "links": { "website": "https://linear.app/" },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/linear-preview",
+      "revision": "87681cc60259423b6c4077bcb879153c63f097ab",
+      "tree": "87681cc60259423b6c4077bcb879153c63f097ab",
+      "skills": [
+        "linear-preview"
+      ],
+      "servers": {
+        "linear": "https://mcp.linear.app/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.notion-preview",
+      "name": "Notion",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Use your Notion workspace.",
+      "category": "Productivity",
+      "longDescription": "Use your Notion workspace through Notion's hosted MCP server. You sign in with Notion in the browser, and Notion decides what the connection can reach.",
+      "links": { "website": "https://www.notion.com/", "docs": "https://developers.notion.com/guides/mcp/get-started-with-mcp" },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/notion-preview",
+      "revision": "ba50058c8d110e1a692d6401c70a6fa1cde95d52",
+      "tree": "ba50058c8d110e1a692d6401c70a6fa1cde95d52",
+      "skills": [
+        "notion-preview"
+      ],
+      "servers": {
+        "notion": "https://mcp.notion.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.supabase-preview",
+      "name": "Supabase",
+      "publisher": "CodeNeter",
+      "version": "0.2.0",
+      "description": "Work with your Supabase projects and databases.",
+      "category": "Developer tools",
+      "longDescription": "Use Supabase's hosted MCP server with its default tools and permissions, which can include writes. Try it in a non-production organization first.",
+      "links": { "website": "https://supabase.com/", "docs": "https://supabase.com/docs/guides/ai-tools/mcp" },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/supabase-preview",
+      "revision": "5340c6625fd4f1c938cfb26ca11f46ec5bd93224",
+      "tree": "5340c6625fd4f1c938cfb26ca11f46ec5bd93224",
+      "skills": [
+        "supabase-preview"
+      ],
+      "servers": {
+        "supabase": "https://mcp.supabase.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.google-sheets",
+      "name": "Google Sheets",
+      "publisher": "CodeNeter",
+      "version": "0.2.0",
+      "description": "Read and edit spreadsheet ranges.",
+      "category": "Productivity",
+      "longDescription": "Read and edit spreadsheet ranges through Google's hosted Sheets MCP server. Sign-in asks Google for one permission: see and edit your spreadsheets. Google hasn't finished reviewing CodeNeter's sign-in yet, so it may show a warning or limit who can connect. You can use your own Google app instead.",
+      "links": { "website": "https://workspace.google.com/products/sheets/" },
+      "source": "catalog:plugins/google-sheets",
+      "revision": "c24347cf5847f74760b4e2f8851335fa6eda19f7",
+      "tree": "c24347cf5847f74760b4e2f8851335fa6eda19f7",
+      "skills": ["google-sheets"],
+      "servers": { "sheets": "https://sheetsmcp.googleapis.com/mcp/v1" },
+      "oauth": {
+        "sheets": {
+          "registration": "codeneter.google.desktop",
+          "scopes": ["https://www.googleapis.com/auth/spreadsheets"]
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.google-docs",
+      "name": "Google Docs",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Read and edit documents.",
+      "category": "Productivity",
+      "longDescription": "Read and edit documents through Google's hosted Docs MCP server. Sign-in asks Google for one permission: see and edit your documents. Google hasn't finished reviewing CodeNeter's sign-in yet, so it may show a warning or limit who can connect. You can use your own Google app instead.",
+      "links": { "website": "https://workspace.google.com/products/docs/" },
+      "source": "catalog:plugins/google-docs",
+      "revision": "7d742b3154b28b456dc4d5af5da64ec7072f95b5",
+      "tree": "7d742b3154b28b456dc4d5af5da64ec7072f95b5",
+      "skills": ["google-docs"],
+      "servers": { "docs": "https://docsmcp.googleapis.com/mcp/v1" },
+      "oauth": {
+        "docs": {
+          "registration": "codeneter.google.desktop",
+          "scopes": ["https://www.googleapis.com/auth/documents"]
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.google-slides",
+      "name": "Google Slides",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Read and edit presentations.",
+      "category": "Productivity",
+      "longDescription": "Read and edit presentations through Google's hosted Slides MCP server. Sign-in asks Google for one permission: see and edit your presentations. Google hasn't finished reviewing CodeNeter's sign-in yet, so it may show a warning or limit who can connect. You can use your own Google app instead.",
+      "links": { "website": "https://workspace.google.com/products/slides/" },
+      "source": "catalog:plugins/google-slides",
+      "revision": "b5883907b42606ccae13605c27d410d89c71224e",
+      "tree": "b5883907b42606ccae13605c27d410d89c71224e",
+      "skills": ["google-slides"],
+      "servers": { "slides": "https://slidesmcp.googleapis.com/mcp/v1" },
+      "oauth": {
+        "slides": {
+          "registration": "codeneter.google.desktop",
+          "scopes": ["https://www.googleapis.com/auth/presentations"]
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.google-calendar",
+      "name": "Google Calendar",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Read and change calendar events.",
+      "category": "Productivity",
+      "longDescription": "Read and change events through Google's hosted Calendar MCP server. Sign-in asks Google for one permission: view and edit events on your calendars. Google hasn't finished reviewing CodeNeter's sign-in yet, so it may show a warning or limit who can connect. You can use your own Google app instead.",
+      "links": { "website": "https://workspace.google.com/products/calendar/" },
+      "source": "catalog:plugins/google-calendar",
+      "revision": "8d97ecdd3e00cb65bd06a3adf9f254af1a7997e9",
+      "tree": "8d97ecdd3e00cb65bd06a3adf9f254af1a7997e9",
+      "skills": ["google-calendar"],
+      "servers": { "calendar": "https://calendarmcp.googleapis.com/mcp/v1" },
+      "oauth": {
+        "calendar": {
+          "registration": "codeneter.google.desktop",
+          "scopes": ["https://www.googleapis.com/auth/calendar.events"]
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.google-drive",
+      "name": "Google Drive",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Read and change the Drive files you use with CodeNeter.",
+      "category": "Productivity",
+      "longDescription": "Read and change files through Google's hosted Drive MCP server. Sign-in asks Google for the drive.file permission, which reaches only the Drive files you use with CodeNeter. Google hasn't finished reviewing CodeNeter's sign-in yet, so it may show a warning or limit who can connect. You can use your own Google app instead.",
+      "links": { "website": "https://workspace.google.com/products/drive/" },
+      "source": "catalog:plugins/google-drive",
+      "revision": "b1344c1a3439d4c491cd12aceae379c52f74af3e",
+      "tree": "b1344c1a3439d4c491cd12aceae379c52f74af3e",
+      "skills": ["google-drive"],
+      "servers": { "drive": "https://drivemcp.googleapis.com/mcp/v1" },
+      "oauth": {
+        "drive": {
+          "registration": "codeneter.google.desktop",
+          "scopes": ["https://www.googleapis.com/auth/drive.file"]
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.google-gmail",
+      "name": "Gmail",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Search and read mail, and manage drafts, labels and trash.",
+      "category": "Communication",
+      "longDescription": "Search and read mail, and work with drafts, labels and trash, through Google's hosted Gmail MCP server. Connects with your own Google app. Sending stays in Gmail.",
+      "links": { "website": "https://workspace.google.com/products/gmail/" },
+      "source": "catalog:plugins/google-gmail",
+      "revision": "430b2f8ee34edcd8d99089fb054485c2737e19f3",
+      "tree": "430b2f8ee34edcd8d99089fb054485c2737e19f3",
+      "skills": ["google-gmail"],
+      "servers": { "gmail": "https://gmailmcp.googleapis.com/mcp/v1" },
+      "oauth": {
+        "gmail": {
+          "registration": "user",
+          "scopes": ["https://www.googleapis.com/auth/gmail.modify"]
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.github",
+      "name": "GitHub",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with GitHub through its hosted MCP server.",
+      "category": "Developer tools",
+      "longDescription": "Use GitHub's hosted MCP server with its default tools. You connect with a personal access token, which CodeNeter stores encrypted and sends only to api.githubcopilot.com. The token decides what the agent can read and change, so give it only the repositories and permissions you need.",
+      "links": { "website": "https://github.com/" },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/github",
+      "revision": "91d89232062364b79aaef045385d64e2c81d1a21",
+      "tree": "91d89232062364b79aaef045385d64e2c81d1a21",
+      "skills": ["github"],
+      "servers": { "github": "https://api.githubcopilot.com/mcp/" },
+      "bearer": {
+        "github": {
+          "header": "Authorization",
+          "value": "Bearer ${input:token}",
+          "input": {
+            "id": "token",
+            "type": "string",
+            "sensitive": true,
+            "required": true,
+            "title": "Personal access token",
+            "help": "Create one in GitHub under Settings, then Developer settings."
+          }
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.slack",
+      "name": "Slack",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Search and work in Slack.",
+      "category": "Communication",
+      "longDescription": "Search and work in Slack through Slack's hosted MCP server. You sign in with Slack in the browser. The connection uses your own user permissions and adds no bot to your workspace. It can read and write messages, files, canvases and lists wherever you can, including private channels and direct messages.",
+      "links": { "website": "https://slack.com/" },
+      "source": "catalog:plugins/slack",
+      "revision": "b1db7ff429a315893a2c02dddd184551d6e86846",
+      "tree": "b1db7ff429a315893a2c02dddd184551d6e86846",
+      "skills": ["slack"],
+      "servers": { "slack": "https://mcp.slack.com/mcp" },
+      "oauth": {
+        "slack": {
+          "clientId": "12735469062133.12741123688082",
+          "scopeDelimiter": ",",
+          "sendResource": false,
+          "hostedCallback": "codeneter-https-v1",
+            "redirect": { "hostname": "127.0.0.1", "port": 8731, "pathname": "/oauth/callback" },
+          "scopes": [
+            "canvases:read", "canvases:write",
+            "channels:history", "channels:read", "channels:write",
+            "chat:write",
+            "emoji:read",
+            "files:read", "files:write",
+            "groups:history", "groups:read", "groups:write",
+            "im:history", "im:read", "im:write",
+            "lists:read", "lists:write",
+            "mpim:history", "mpim:read", "mpim:write",
+            "reactions:read", "reactions:write",
+            "search:read.files", "search:read.im", "search:read.mpim", "search:read.private", "search:read.public", "search:read.users",
+            "users:read", "users:read.email"
+          ]
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.canva",
+      "name": "Canva",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with your Canva designs.",
+      "category": "Design",
+      "longDescription": "Use Canva's hosted MCP server. Sign-in registers CodeNeter with Canva in the browser, and the permissions Canva asks for include editing designs.",
+      "links": { "website": "https://www.canva.com/" },
+      "source": "catalog:plugins/canva",
+      "revision": "06ceccb9fd26d2ddfcffaac61da979901f4d7c15",
+      "tree": "06ceccb9fd26d2ddfcffaac61da979901f4d7c15",
+      "skills": ["canva"],
+      "servers": { "canva": "https://mcp.canva.com/mcp" },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.hubspot",
+      "name": "HubSpot",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with HubSpot through a connector you create.",
+      "category": "Sales",
+      "longDescription": "Use HubSpot's hosted MCP server with a connector you create in HubSpot. You enter its client ID and secret once. The secret is stored encrypted on this computer and sent only to HubSpot's token service.",
+      "links": { "website": "https://www.hubspot.com/" },
+      "source": "catalog:plugins/hubspot",
+      "revision": "3ca555454d4977387fcf9736e623c80b669c7b6e",
+      "tree": "3ca555454d4977387fcf9736e623c80b669c7b6e",
+      "skills": ["hubspot"],
+      "servers": { "hubspot": "https://mcp.hubspot.com/" },
+      "registration": {
+        "hubspot": {
+          "issuer": "https://mcp.hubspot.com",
+          "tokenEndpoint": "https://mcp.hubspot.com/oauth/v3/token",
+          "redirect": { "hostname": "127.0.0.1", "port": 8732, "pathname": "/oauth/callback" },
+          "inputs": [
+            {
+              "id": "client_id",
+              "type": "string",
+              "sensitive": false,
+              "required": true,
+              "title": "Client ID",
+              "help": "From your HubSpot MCP auth app.",
+              "stage": "register",
+              "role": "client_id"
+            },
+            {
+              "id": "client_secret",
+              "type": "string",
+              "sensitive": true,
+              "required": true,
+              "title": "Client secret",
+              "help": "From the same app.",
+              "stage": "register",
+              "role": "client_secret"
+            }
+          ]
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.framelink",
+      "name": "Framelink MCP for Figma",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Read Figma files through a server on this computer.",
+      "category": "Design",
+      "longDescription": "Read Figma files with the community Framelink server, which runs on this computer. You paste a Figma personal access token with read access to file content, and only that local process receives it.",
+      "links": { "website": "https://github.com/GLips/Figma-Context-MCP" },
+      "source": "catalog:plugins/framelink",
+      "revision": "1ae6eab33aeec3200d551699770415e1e4ec3fb1",
+      "tree": "1ae6eab33aeec3200d551699770415e1e4ec3fb1",
+      "skills": ["framelink"],
+      "servers": {},
+      "childEnv": {
+        "framelink": {
+          "package": "figma-developer-mcp",
+          "version": "0.13.2",
+          "integrity": "sha512-7Flx0S/3gI7dIm+9G6BCogwne0o9LdYaCxtDLappiZZUZgqoNiXws/T1kn2R2tqr1iRzFPStqlwf+bPrcscQ0Q==",
+          "filesHash": "db50e68719ded1613da4286aaa2529b905242bcb3f49a9cf99e8284fcc708ee0",
+          "args": ["--stdio", "--no-telemetry", "--skip-image-downloads"],
+          "input": {
+            "id": "token",
+            "type": "string",
+            "sensitive": true,
+            "required": true,
+            "title": "Figma personal access token",
+            "help": "A Figma personal access token with the file_content:read scope."
+          },
+          "env": { "FIGMA_API_KEY": "token" }
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.vercel",
+      "name": "Vercel",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with your Vercel projects, deployments, and analytics.",
+      "category": "Developer tools",
+      "longDescription": "Search Vercel documentation, manage projects and deployments, read deployment logs, and query Web Analytics through Vercel's hosted MCP server. You sign in with Vercel in the browser.",
+      "links": {
+        "website": "https://vercel.com/",
+        "docs": "https://vercel.com/docs/agent-resources/vercel-mcp"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/vercel",
+      "revision": "8e17a17b50f72d80ed26fbea6858b39136bf5d1d",
+      "tree": "8e17a17b50f72d80ed26fbea6858b39136bf5d1d",
+      "skills": [
+        "vercel"
+      ],
+      "servers": {
+        "vercel": "https://mcp.vercel.com"
+      },
+      "signInHosts": { "vercel": ["api.vercel.com"] },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.cloudflare",
+      "name": "Cloudflare",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with your Cloudflare account and documentation.",
+      "category": "Developer tools",
+      "longDescription": "Use Cloudflare's hosted API MCP server to search Cloudflare documentation and call the Cloudflare API. You sign in with Cloudflare in the browser and choose which permissions to grant.",
+      "links": {
+        "website": "https://www.cloudflare.com/",
+        "docs": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/cloudflare",
+      "revision": "0e5bfbba6f419a6094ac2e1df3bdcae71140f23a",
+      "tree": "0e5bfbba6f419a6094ac2e1df3bdcae71140f23a",
+      "skills": [
+        "cloudflare"
+      ],
+      "servers": {
+        "cloudflare": "https://mcp.cloudflare.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.netlify",
+      "name": "Netlify",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with your Netlify sites and deploys.",
+      "category": "Developer tools",
+      "longDescription": "Use Netlify's hosted MCP server for sites, deploys, and the other account actions it exposes. You sign in with Netlify in the browser.",
+      "links": {
+        "website": "https://www.netlify.com/",
+        "docs": "https://docs.netlify.com/build/build-with-ai/agent-setup-guides/agent-setup-overview/"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/netlify",
+      "revision": "7c806e1fce19fdc362b2e960bbcdddc53255fd8e",
+      "tree": "7c806e1fce19fdc362b2e960bbcdddc53255fd8e",
+      "skills": [
+        "netlify"
+      ],
+      "servers": {
+        "netlify": "https://mcp.netlify.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.stripe",
+      "name": "Stripe",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with the Stripe API and Stripe documentation.",
+      "category": "Developer tools",
+      "longDescription": "Use Stripe's hosted MCP server to call the Stripe API and search Stripe documentation. You sign in with Stripe in the browser.",
+      "links": {
+        "website": "https://stripe.com/",
+        "docs": "https://docs.stripe.com/mcp"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/stripe",
+      "revision": "ae5d7d1c6be1f0b62b87a060c507176376a1d2c7",
+      "tree": "ae5d7d1c6be1f0b62b87a060c507176376a1d2c7",
+      "skills": [
+        "stripe"
+      ],
+      "servers": {
+        "stripe": "https://mcp.stripe.com"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.atlassian",
+      "name": "Atlassian",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with Jira and Confluence.",
+      "category": "Productivity",
+      "longDescription": "Search, create, and update Jira work and Confluence pages through Atlassian's hosted MCP server. You sign in with Atlassian in the browser, and each action stays within the access you already have.",
+      "links": {
+        "website": "https://www.atlassian.com/",
+        "docs": "https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/atlassian",
+      "revision": "a2cd1f622e21f2c703336162f5478935c7641953",
+      "tree": "a2cd1f622e21f2c703336162f5478935c7641953",
+      "skills": [
+        "atlassian"
+      ],
+      "servers": {
+        "atlassian": "https://mcp.atlassian.com/v2/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.gitlab",
+      "name": "GitLab",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with GitLab projects, issues, and merge requests.",
+      "category": "Developer tools",
+      "longDescription": "Use GitLab's hosted MCP server on GitLab.com for projects, issues, and merge requests. You sign in with GitLab in the browser.",
+      "links": {
+        "website": "https://gitlab.com/",
+        "docs": "https://docs.gitlab.com/user/model_context_protocol/mcp_server/"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/gitlab",
+      "revision": "dd630d962786561dd14a11ff65b865c99c514c96",
+      "tree": "dd630d962786561dd14a11ff65b865c99c514c96",
+      "skills": [
+        "gitlab"
+      ],
+      "servers": {
+        "gitlab": "https://gitlab.com/api/v4/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.datadog",
+      "name": "Datadog",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Query Datadog logs, metrics, traces, and other observability data.",
+      "category": "Developer tools",
+      "longDescription": "Query observability data through Datadog's hosted MCP server for the US1 site. You sign in with Datadog in the browser.",
+      "links": {
+        "website": "https://www.datadoghq.com/",
+        "docs": "https://docs.datadoghq.com/mcp_server/"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/datadog",
+      "revision": "4a2d8e506dd9f824e3a1319580eed7c4c4c581d1",
+      "tree": "4a2d8e506dd9f824e3a1319580eed7c4c4c581d1",
+      "skills": [
+        "datadog"
+      ],
+      "servers": {
+        "datadog": "https://mcp.datadoghq.com/v1/mcp"
+      },
+      "signInHosts": { "datadog": ["app.datadoghq.com"] },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.posthog",
+      "name": "PostHog",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with feature flags, analytics, and the rest of your PostHog project.",
+      "category": "Developer tools",
+      "longDescription": "Use PostHog's hosted MCP server for the products it exposes, including feature flags, analytics, and errors. You sign in with PostHog in the browser, and PostHog routes the account to its US or EU region.",
+      "links": {
+        "website": "https://posthog.com/",
+        "docs": "https://posthog.com/docs/model-context-protocol"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/posthog",
+      "revision": "c5a7dfb2192cb35b7f5f120a45da00cda992e61d",
+      "tree": "c5a7dfb2192cb35b7f5f120a45da00cda992e61d",
+      "skills": [
+        "posthog"
+      ],
+      "servers": {
+        "posthog": "https://mcp.posthog.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.neon",
+      "name": "Neon",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Manage Neon projects, queries, and schema changes.",
+      "category": "Developer tools",
+      "longDescription": "Manage Neon projects, run queries, and change schemas through Neon's hosted MCP server. You sign in with Neon in the browser. The default tools can include writes.",
+      "links": {
+        "website": "https://neon.com/",
+        "docs": "https://neon.com/docs/ai/neon-mcp-server"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/neon",
+      "revision": "d096059317da5a964b96c6315ad5e990c8bd30de",
+      "tree": "d096059317da5a964b96c6315ad5e990c8bd30de",
+      "skills": [
+        "neon"
+      ],
+      "servers": {
+        "neon": "https://mcp.neon.tech/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.huggingface",
+      "name": "Hugging Face",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Search the Hugging Face Hub and use its hosted tools.",
+      "category": "Developer tools",
+      "longDescription": "Search the Hugging Face Hub and use the tools the hosted MCP server exposes. You sign in with Hugging Face in the browser.",
+      "links": {
+        "website": "https://huggingface.co/",
+        "docs": "https://huggingface.co/docs/hub/main/en/agents-mcp"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/huggingface",
+      "revision": "eeda4c896201967a0c72de1714b5c35a0bc36c0c",
+      "tree": "eeda4c896201967a0c72de1714b5c35a0bc36c0c",
+      "skills": [
+        "huggingface"
+      ],
+      "servers": {
+        "huggingface": "https://huggingface.co/mcp?login"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.context7",
+      "name": "Context7",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Look up current library documentation.",
+      "category": "Developer tools",
+      "longDescription": "Look up current library documentation through Context7's hosted MCP server. You sign in with Context7 in the browser.",
+      "links": {
+        "website": "https://context7.com/",
+        "docs": "https://context7.com/docs/resources/all-clients"
+      },
+      "source": "catalog:plugins/context7",
+      "revision": "b6ed39697407e1af106fc9d193c2634f97c20667",
+      "tree": "b6ed39697407e1af106fc9d193c2634f97c20667",
+      "skills": [
+        "context7"
+      ],
+      "servers": {
+        "context7": "https://mcp.context7.com/mcp/oauth"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.prisma",
+      "name": "Prisma",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Manage Prisma Postgres databases and Prisma Compute apps.",
+      "category": "Developer tools",
+      "longDescription": "Manage Prisma Postgres databases, Prisma Compute apps, and Object Storage through Prisma's hosted MCP server. You sign in with your Prisma account and select a workspace.",
+      "links": {
+        "website": "https://www.prisma.io/",
+        "docs": "https://www.prisma.io/docs/ai/tools/mcp-server"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/prisma",
+      "revision": "d2fed3faa2131783f7623c93cdb2976faabce408",
+      "tree": "d2fed3faa2131783f7623c93cdb2976faabce408",
+      "skills": [
+        "prisma"
+      ],
+      "servers": {
+        "prisma": "https://mcp.prisma.io/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.webflow",
+      "name": "Webflow",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with your Webflow sites.",
+      "category": "Design",
+      "longDescription": "Design and manage Webflow sites through Webflow's hosted MCP server. You sign in with Webflow in the browser and choose the sites and workspaces to allow.",
+      "links": {
+        "website": "https://webflow.com/",
+        "docs": "https://developers.webflow.com/mcp/reference/how-it-works"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/webflow",
+      "revision": "18db17a8338808923b39165b6c02b6a0505d64f7",
+      "tree": "18db17a8338808923b39165b6c02b6a0505d64f7",
+      "skills": [
+        "webflow"
+      ],
+      "servers": {
+        "webflow": "https://mcp.webflow.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.miro",
+      "name": "Miro",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with Miro boards.",
+      "category": "Design",
+      "longDescription": "Work with Miro boards in the team you select through Miro's hosted MCP server. You sign in with Miro in the browser.",
+      "links": {
+        "website": "https://miro.com/",
+        "docs": "https://developers.miro.com/docs/connecting-to-miro-mcp"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/miro",
+      "revision": "95ce5e998de0bd70be5e18171ecd218c8386f000",
+      "tree": "95ce5e998de0bd70be5e18171ecd218c8386f000",
+      "skills": [
+        "miro"
+      ],
+      "servers": {
+        "miro": "https://mcp.miro.com/"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.zapier",
+      "name": "Zapier",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Run Zapier actions from your account.",
+      "category": "Productivity",
+      "longDescription": "Call the Zapier actions on your account through Zapier's hosted MCP server. You sign in with Zapier in the browser, and Zapier attaches the connection to your default MCP server.",
+      "links": {
+        "website": "https://zapier.com/",
+        "docs": "https://docs.zapier.com/mcp/overview/how-connections-work"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/zapier",
+      "revision": "00d395911b0789ce581814edfff7a1e48bd5f8a3",
+      "tree": "00d395911b0789ce581814edfff7a1e48bd5f8a3",
+      "skills": [
+        "zapier"
+      ],
+      "servers": {
+        "zapier": "https://mcp.zapier.com/api/v1/connect"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.asana",
+      "name": "Asana",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with tasks and projects in Asana.",
+      "category": "Productivity",
+      "longDescription": "Work with your Asana workspace through Asana's hosted MCP server. You create an MCP app in the Asana developer console, register the redirect URL http://127.0.0.1:8733/oauth/callback, and enter its client ID and client secret.",
+      "links": {
+        "website": "https://asana.com/",
+        "docs": "https://developers.asana.com/docs/integrating-with-asanas-mcp-server"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/asana",
+      "revision": "3fb0740d6c0af73420a90e1e79bf8f7610d5c6b4",
+      "tree": "3fb0740d6c0af73420a90e1e79bf8f7610d5c6b4",
+      "skills": [
+        "asana"
+      ],
+      "servers": {
+        "asana": "https://mcp.asana.com/v2/mcp"
+      },
+      "registration": {
+        "asana": {
+          "issuer": "https://app.asana.com",
+          "tokenEndpoint": "https://app.asana.com/-/oauth_token",
+          "redirect": {
+            "hostname": "127.0.0.1",
+            "port": 8733,
+            "pathname": "/oauth/callback"
+          },
+          "inputs": [
+            {
+              "id": "client_id",
+              "type": "string",
+              "sensitive": false,
+              "required": true,
+              "title": "Client ID",
+              "help": "From the MCP app in the Asana developer console.",
+              "stage": "register",
+              "role": "client_id"
+            },
+            {
+              "id": "client_secret",
+              "type": "string",
+              "sensitive": true,
+              "required": true,
+              "title": "Client secret",
+              "help": "From the same app.",
+              "stage": "register",
+              "role": "client_secret"
+            }
+          ]
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.monday",
+      "name": "monday.com",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with monday.com boards and items.",
+      "category": "Productivity",
+      "longDescription": "Read and write monday.com boards, items, and columns through monday.com's hosted MCP server. You sign in with monday.com in the browser. Tool calls count toward the account's API limit.",
+      "links": {
+        "website": "https://monday.com/",
+        "docs": "https://developer.monday.com/api-reference/docs/mondaycom-mcp"
+      },
+      "source": "catalog:plugins/monday",
+      "revision": "e9c28b6a3a0c11cb161e43b3af801af55cef9da9",
+      "tree": "e9c28b6a3a0c11cb161e43b3af801af55cef9da9",
+      "skills": [
+        "monday"
+      ],
+      "servers": {
+        "monday": "https://mcp.monday.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.clickup",
+      "name": "ClickUp",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with tasks, lists, and docs in ClickUp.",
+      "category": "Productivity",
+      "longDescription": "Work with tasks, lists, and docs in your ClickUp workspace through ClickUp's hosted MCP server. You sign in with ClickUp in the browser. ClickUp does not accept an API key on this server.",
+      "links": {
+        "website": "https://clickup.com/",
+        "docs": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/clickup",
+      "revision": "210d9150dc84f4899c3ddee5a6775e1e4fa626bf",
+      "tree": "210d9150dc84f4899c3ddee5a6775e1e4fa626bf",
+      "skills": [
+        "clickup"
+      ],
+      "servers": {
+        "clickup": "https://mcp.clickup.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.airtable",
+      "name": "Airtable",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Query and update your Airtable bases.",
+      "category": "Productivity",
+      "longDescription": "Query and update Airtable bases through Airtable's hosted MCP server. You sign in with Airtable in the browser and choose which bases, apps, and workspaces to allow.",
+      "links": {
+        "website": "https://www.airtable.com/",
+        "docs": "https://airtable.com/developers/agents/mcp/getting-started"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/airtable",
+      "revision": "fb9be80d4ff681f59eefadfab9ba38ebf68783e8",
+      "tree": "fb9be80d4ff681f59eefadfab9ba38ebf68783e8",
+      "skills": [
+        "airtable"
+      ],
+      "servers": {
+        "airtable": "https://mcp.airtable.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.box",
+      "name": "Box",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Search and use files in Box.",
+      "category": "Productivity",
+      "longDescription": "Search and use Box files through Box's hosted MCP server. An admin creates integration credentials in the Box Admin Console, adds the redirect URL http://127.0.0.1:8734/oauth/callback, and you enter the client ID and client secret.",
+      "links": {
+        "website": "https://www.box.com/",
+        "docs": "https://developer.box.com/guides/box-mcp"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/box",
+      "revision": "78910606daf4a41f233d8b278065cc7471e72b90",
+      "tree": "78910606daf4a41f233d8b278065cc7471e72b90",
+      "skills": [
+        "box"
+      ],
+      "servers": {
+        "box": "https://mcp.box.com"
+      },
+      "registration": {
+        "box": {
+          "issuer": "https://api.box.com",
+          "tokenEndpoint": "https://api.box.com/oauth2/token",
+          "redirect": {
+            "hostname": "127.0.0.1",
+            "port": 8734,
+            "pathname": "/oauth/callback"
+          },
+          "inputs": [
+            {
+              "id": "client_id",
+              "type": "string",
+              "sensitive": false,
+              "required": true,
+              "title": "Client ID",
+              "help": "From the Box MCP integration credentials in the Admin Console.",
+              "stage": "register",
+              "role": "client_id"
+            },
+            {
+              "id": "client_secret",
+              "type": "string",
+              "sensitive": true,
+              "required": true,
+              "title": "Client secret",
+              "help": "From the same app.",
+              "stage": "register",
+              "role": "client_secret"
+            }
+          ]
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.intercom",
+      "name": "Intercom",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with conversations, contacts, and articles in Intercom.",
+      "category": "Communication",
+      "longDescription": "Read Intercom conversations, contacts, and Help Center articles through Intercom's hosted MCP server for US workspaces. You sign in with Intercom in the browser.",
+      "links": {
+        "website": "https://www.intercom.com/",
+        "docs": "https://developers.intercom.com/docs/guides/mcp"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/intercom",
+      "revision": "ffeda69dfa0dcc3d1ebaed4b8703257703d39ac8",
+      "tree": "ffeda69dfa0dcc3d1ebaed4b8703257703d39ac8",
+      "skills": [
+        "intercom"
+      ],
+      "servers": {
+        "intercom": "https://mcp.intercom.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.zoom",
+      "name": "Zoom",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with Zoom meetings, recordings, chat, and docs.",
+      "category": "Communication",
+      "longDescription": "Work with Zoom meetings, recordings, chat, and docs through Zoom's hosted MCP server. You create a General app in the Zoom App Marketplace, add the redirect URL http://127.0.0.1:8735/oauth/callback, and enter its client ID and client secret.",
+      "links": {
+        "website": "https://zoom.us/",
+        "docs": "https://developers.zoom.us/docs/mcp/"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/zoom",
+      "revision": "6b7b39751f531c59d910d907ad30c14afb214b90",
+      "tree": "6b7b39751f531c59d910d907ad30c14afb214b90",
+      "skills": [
+        "zoom"
+      ],
+      "servers": {
+        "zoom": "https://mcp.zoom.us/mcp/zoom/streamable"
+      },
+      "registration": {
+        "zoom": {
+          "issuer": "https://zoom.us",
+          "tokenEndpoint": "https://zoom.us/oauth/token",
+          "redirect": {
+            "hostname": "127.0.0.1",
+            "port": 8735,
+            "pathname": "/oauth/callback"
+          },
+          "inputs": [
+            {
+              "id": "client_id",
+              "type": "string",
+              "sensitive": false,
+              "required": true,
+              "title": "Client ID",
+              "help": "From the General app you create in the Zoom App Marketplace.",
+              "stage": "register",
+              "role": "client_id"
+            },
+            {
+              "id": "client_secret",
+              "type": "string",
+              "sensitive": true,
+              "required": true,
+              "title": "Client secret",
+              "help": "From the same app.",
+              "stage": "register",
+              "role": "client_secret"
+            }
+          ]
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.paypal",
+      "name": "PayPal",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with your PayPal merchant account.",
+      "category": "Sales",
+      "longDescription": "Use PayPal's hosted MCP server for the merchant tasks it exposes. You sign in with PayPal in the browser.",
+      "links": {
+        "website": "https://www.paypal.com/",
+        "docs": "https://developer.paypal.com/ai-tools/mcp-server"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/paypal",
+      "revision": "c5780f72938435f3f39bd1c5124854de48717630",
+      "tree": "c5780f72938435f3f39bd1c5124854de48717630",
+      "skills": [
+        "paypal"
+      ],
+      "servers": {
+        "paypal": "https://mcp.paypal.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.calendly",
+      "name": "Calendly",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Book and manage meetings in Calendly.",
+      "category": "Productivity",
+      "longDescription": "Book and manage meetings through Calendly's hosted MCP server. You sign in with Calendly in the browser. Calendly registers the client for you.",
+      "links": {
+        "website": "https://calendly.com/",
+        "docs": "https://developer.calendly.com/docs/mcp/calendly-mcp-server"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/calendly",
+      "revision": "8a6d1a2d48d2ae7953c88c8b01a707920c92065f",
+      "tree": "8a6d1a2d48d2ae7953c88c8b01a707920c92065f",
+      "skills": [
+        "calendly"
+      ],
+      "servers": {
+        "calendly": "https://mcp.calendly.com/"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.todoist",
+      "name": "Todoist",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Read and update your Todoist tasks and projects.",
+      "category": "Productivity",
+      "longDescription": "Read, create, and update tasks and projects through Todoist's hosted MCP server. You sign in with Todoist in the browser.",
+      "links": {
+        "website": "https://todoist.com/",
+        "docs": "https://developer.todoist.com/api/v1/todoist-mcp.md"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/todoist",
+      "revision": "123cc1381640226ef72d0f688f320ad0ecf10aa2",
+      "tree": "123cc1381640226ef72d0f688f320ad0ecf10aa2",
+      "skills": [
+        "todoist"
+      ],
+      "servers": {
+        "todoist": "https://ai.todoist.net/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.planetscale",
+      "name": "PlanetScale",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Query PlanetScale databases and Insights.",
+      "category": "Developer tools",
+      "longDescription": "Query PlanetScale databases and Insights through PlanetScale's hosted MCP server. You sign in with PlanetScale in the browser, and the consent screen asks for the query access your role allows.",
+      "links": {
+        "website": "https://planetscale.com/",
+        "docs": "https://planetscale.com/docs/mcp-server.md"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/planetscale",
+      "revision": "515e00ad63e15ee4c03f17bd237fa801658d6ee2",
+      "tree": "515e00ad63e15ee4c03f17bd237fa801658d6ee2",
+      "skills": [
+        "planetscale"
+      ],
+      "servers": {
+        "planetscale": "https://mcp.pscale.dev/mcp/planetscale"
+      },
+      "signInHosts": {
+        "planetscale": [
+          "auth.planetscale.com",
+          "app.planetscale.com"
+        ]
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.upstash",
+      "name": "Upstash",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Manage Upstash Redis, QStash, and workflows.",
+      "category": "Developer tools",
+      "longDescription": "Manage Upstash Redis, QStash, and workflows through Upstash's hosted MCP server. You sign in with Upstash in the browser.",
+      "links": {
+        "website": "https://upstash.com/",
+        "docs": "https://upstash.com/docs/agent-resources/mcp"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/upstash",
+      "revision": "82b9b00d3d5377505ba2be9accc8a50eff2d0408",
+      "tree": "82b9b00d3d5377505ba2be9accc8a50eff2d0408",
+      "skills": [
+        "upstash"
+      ],
+      "servers": {
+        "upstash": "https://mcp.upstash.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.clickhouse",
+      "name": "ClickHouse",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Query ClickHouse Cloud services.",
+      "category": "Developer tools",
+      "longDescription": "Query ClickHouse Cloud services through ClickHouse's hosted remote MCP server. You sign in with ClickHouse Cloud in the browser.",
+      "links": {
+        "website": "https://clickhouse.com/",
+        "docs": "https://clickhouse.com/docs/products/cloud/features/ai-ml/mcp/remote-mcp.md"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/clickhouse",
+      "revision": "6ff2a120844ab1585ff16a073c92fb866fac9fe9",
+      "tree": "6ff2a120844ab1585ff16a073c92fb866fac9fe9",
+      "skills": [
+        "clickhouse"
+      ],
+      "servers": {
+        "clickhouse": "https://mcp.clickhouse.cloud/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.cockroachdb",
+      "name": "CockroachDB",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Manage CockroachDB Cloud clusters.",
+      "category": "Developer tools",
+      "longDescription": "Manage CockroachDB Cloud through Cockroach Labs' hosted MCP server. You sign in in the browser and can grant read access, write access, or both.",
+      "links": {
+        "website": "https://www.cockroachlabs.com/",
+        "docs": "https://docs.cockroachlabs.com/docs/cockroachcloud/connect-to-the-cockroachdb-cloud-mcp-server"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/cockroachdb",
+      "revision": "2f3866d18408ef3561fc403e20e7fb8b8d44e4cf",
+      "tree": "2f3866d18408ef3561fc403e20e7fb8b8d44e4cf",
+      "skills": [
+        "cockroachdb"
+      ],
+      "servers": {
+        "cockroachdb": "https://cockroachlabs.cloud/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.appwrite",
+      "name": "Appwrite",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with your Appwrite Cloud project.",
+      "category": "Developer tools",
+      "longDescription": "Work with your Appwrite Cloud project and documentation through Appwrite's hosted MCP server. You sign in with Appwrite in the browser.",
+      "links": {
+        "website": "https://appwrite.io/",
+        "docs": "https://appwrite.io/docs/tooling/ai/mcp-servers"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/appwrite",
+      "revision": "87ae273aa5c8bd0af102b28742055d4eca17763a",
+      "tree": "87ae273aa5c8bd0af102b28742055d4eca17763a",
+      "skills": [
+        "appwrite"
+      ],
+      "servers": {
+        "appwrite": "https://mcp.appwrite.io/"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.grafana",
+      "name": "Grafana",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Query Grafana Cloud dashboards, metrics, and alerts.",
+      "category": "Developer tools",
+      "longDescription": "Query Grafana Cloud dashboards, metrics, and alerts through Grafana's hosted MCP server. You sign in with Grafana Cloud in the browser, and the server can request read, query, and write scopes.",
+      "links": {
+        "website": "https://grafana.com/",
+        "docs": "https://grafana.com/docs/grafana-cloud/ai-tools/mcp-servers/cloud-mcp/"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/grafana",
+      "revision": "c78a2580aa7a2661e9e545a0c2a4a37840cd7e28",
+      "tree": "c78a2580aa7a2661e9e545a0c2a4a37840cd7e28",
+      "skills": [
+        "grafana"
+      ],
+      "servers": {
+        "grafana": "https://mcp.grafana.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.pagerduty",
+      "name": "PagerDuty",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Manage PagerDuty incidents and on-call schedules.",
+      "category": "Developer tools",
+      "longDescription": "Manage PagerDuty incidents and on-call schedules through the US endpoint of PagerDuty's hosted MCP server. Register an app in PagerDuty with OAuth 2.0 (Scoped OAuth), add the redirect URL http://127.0.0.1:8736/oauth/callback on the Configure OAuth 2.0 step, since PagerDuty can't add it later, and enter the client ID and client secret.",
+      "links": {
+        "website": "https://www.pagerduty.com/",
+        "docs": "https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server.md"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/pagerduty",
+      "revision": "ffa5de3d1a9b463dcf0f8b3e01daaa10e32e420a",
+      "tree": "ffa5de3d1a9b463dcf0f8b3e01daaa10e32e420a",
+      "skills": [
+        "pagerduty"
+      ],
+      "servers": {
+        "pagerduty": "https://mcp.pagerduty.com/mcp"
+      },
+      "registration": {
+        "pagerduty": {
+          "issuer": "https://app.pagerduty.com/global/oauth/anonymous",
+          "tokenEndpoint": "https://app.pagerduty.com/global/oauth/token",
+          "redirect": {
+            "hostname": "127.0.0.1",
+            "port": 8736,
+            "pathname": "/oauth/callback"
+          },
+          "inputs": [
+            {
+              "id": "client_id",
+              "type": "string",
+              "sensitive": false,
+              "required": true,
+              "title": "Client ID",
+              "help": "From the OAuth app you register in PagerDuty.",
+              "stage": "register",
+              "role": "client_id"
+            },
+            {
+              "id": "client_secret",
+              "type": "string",
+              "sensitive": true,
+              "required": true,
+              "title": "Client secret",
+              "help": "From the same app.",
+              "stage": "register",
+              "role": "client_secret"
+            }
+          ]
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.incident",
+      "name": "incident.io",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Respond to incidents in incident.io.",
+      "category": "Developer tools",
+      "longDescription": "Respond to incidents and work with on-call schedules through incident.io's hosted MCP server. You sign in with incident.io in the browser. An incident.io admin first turns on the MCP server under Settings → MCP and allows CodeNeter's redirect domain.",
+      "links": {
+        "website": "https://incident.io/",
+        "docs": "https://docs.incident.io/ai/remote-mcp"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/incident",
+      "revision": "4d7c7f4fd6ea468642c08a8d08be65cbe0716c4a",
+      "tree": "4d7c7f4fd6ea468642c08a8d08be65cbe0716c4a",
+      "skills": [
+        "incident"
+      ],
+      "servers": {
+        "incident": "https://mcp.incident.io/mcp"
+      },
+      "signInHosts": {
+        "incident": [
+          "app.incident.io"
+        ]
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.launchdarkly",
+      "name": "LaunchDarkly",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Manage LaunchDarkly feature flags.",
+      "category": "Developer tools",
+      "longDescription": "Manage LaunchDarkly feature flags through LaunchDarkly's hosted MCP server. You sign in with LaunchDarkly in the browser. EU and Federal accounts use a different environment, which this listing does not point at.",
+      "links": {
+        "website": "https://launchdarkly.com/",
+        "docs": "https://launchdarkly.com/docs/home/getting-started/mcp-hosted"
+      },
+      "source": "catalog:plugins/launchdarkly",
+      "revision": "7874150d49f7446570ad9174c8973ce99b01c397",
+      "tree": "7874150d49f7446570ad9174c8973ce99b01c397",
+      "skills": [
+        "launchdarkly"
+      ],
+      "servers": {
+        "launchdarkly": "https://mcp.launchdarkly.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.amplitude",
+      "name": "Amplitude",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Query your Amplitude project.",
+      "category": "Developer tools",
+      "longDescription": "Query your Amplitude project through Amplitude's US hosted MCP server. You sign in with Amplitude in the browser. EU accounts use mcp.eu.amplitude.com, which this listing does not point at.",
+      "links": {
+        "website": "https://amplitude.com/",
+        "docs": "https://amplitude.com/docs/amplitude-ai/amplitude-mcp"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/amplitude",
+      "revision": "1d1b045983c2ae415ecfe1141af69abb09d592a3",
+      "tree": "1d1b045983c2ae415ecfe1141af69abb09d592a3",
+      "skills": [
+        "amplitude"
+      ],
+      "servers": {
+        "amplitude": "https://mcp.amplitude.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.workos",
+      "name": "WorkOS",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Manage WorkOS authentication and organizations.",
+      "category": "Developer tools",
+      "longDescription": "Manage WorkOS authentication and organizations through WorkOS's hosted MCP server. You sign in with WorkOS in the browser.",
+      "links": {
+        "website": "https://workos.com/",
+        "docs": "https://workos.com/docs/mcp"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/workos",
+      "revision": "5341549187a72b52fae69bf634ca237db4380fd7",
+      "tree": "5341549187a72b52fae69bf634ca237db4380fd7",
+      "skills": [
+        "workos"
+      ],
+      "servers": {
+        "workos": "https://mcp.workos.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.postman",
+      "name": "Postman",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with Postman collections and APIs.",
+      "category": "Developer tools",
+      "longDescription": "Work with your Postman collections and APIs through Postman's hosted MCP server. You sign in with Postman in the browser.",
+      "links": {
+        "website": "https://www.postman.com/",
+        "docs": "https://www.postman.com/product/mcp-server/"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/postman",
+      "revision": "6ecbb0a550054e2869500590e2b1d6f8ff196b8d",
+      "tree": "6ecbb0a550054e2869500590e2b1d6f8ff196b8d",
+      "skills": [
+        "postman"
+      ],
+      "servers": {
+        "postman": "https://mcp.postman.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.render",
+      "name": "Render",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Manage Render services, deploys, and logs.",
+      "category": "Developer tools",
+      "longDescription": "Manage Render services, deploys, and logs through Render's hosted MCP server. You connect with a Render API key, which is sent as an Authorization bearer header.",
+      "links": {
+        "website": "https://render.com/",
+        "docs": "https://render.com/docs/mcp-server"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/render",
+      "revision": "24f8eae9768ba81d3c655558296b7558c6252680",
+      "tree": "24f8eae9768ba81d3c655558296b7558c6252680",
+      "skills": [
+        "render"
+      ],
+      "servers": {
+        "render": "https://mcp.render.com/mcp"
+      },
+      "bearer": {
+        "render": {
+          "header": "Authorization",
+          "value": "Bearer ${input:token}",
+          "input": {
+            "id": "token",
+            "type": "string",
+            "sensitive": true,
+            "required": true,
+            "title": "API key",
+            "help": "From Render Account Settings, under API keys."
+          }
+        }
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.resend",
+      "name": "Resend",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Send and manage email in Resend.",
+      "category": "Developer tools",
+      "longDescription": "Send and manage email through Resend's hosted MCP server. You sign in with Resend in the browser.",
+      "links": {
+        "website": "https://resend.com/",
+        "docs": "https://resend.com/docs/mcp"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/resend",
+      "revision": "83a7e0067568ba3635fc6c50eb3e31853456d59a",
+      "tree": "83a7e0067568ba3635fc6c50eb3e31853456d59a",
+      "skills": [
+        "resend"
+      ],
+      "servers": {
+        "resend": "https://mcp.resend.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.semgrep",
+      "name": "Semgrep",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Review Semgrep findings for your code.",
+      "category": "Developer tools",
+      "longDescription": "Review Semgrep findings through Semgrep's hosted MCP server. You sign in with Semgrep in the browser.",
+      "links": {
+        "website": "https://semgrep.dev/",
+        "docs": "https://docs.semgrep.dev/mcp/overview"
+      },
+      "source": "catalog:plugins/semgrep",
+      "revision": "2e4e5911344a1aa2ffb796196ecf997139231885",
+      "tree": "2e4e5911344a1aa2ffb796196ecf997139231885",
+      "skills": [
+        "semgrep"
+      ],
+      "servers": {
+        "semgrep": "https://semgrep.dev/api/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.hex",
+      "name": "Hex",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with Hex projects.",
+      "category": "Developer tools",
+      "longDescription": "Work with Hex projects through Hex's default hosted MCP server at app.hex.tech. You sign in with Hex in the browser. EU, HIPAA, and single-tenant workspaces use a different host.",
+      "links": {
+        "website": "https://hex.tech/",
+        "docs": "https://learn.hex.tech/docs/api-integrations/mcp-server"
+      },
+      "source": "catalog:plugins/hex",
+      "revision": "0cde5c89589084a68337312ffba2d4ce10d83193",
+      "tree": "0cde5c89589084a68337312ffba2d4ce10d83193",
+      "skills": [
+        "hex"
+      ],
+      "servers": {
+        "hex": "https://app.hex.tech/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.firecrawl",
+      "name": "Firecrawl",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Search and read web pages with Firecrawl.",
+      "category": "Developer tools",
+      "longDescription": "Search and read web pages through Firecrawl's hosted MCP server. You sign in with Firecrawl in the browser.",
+      "links": {
+        "website": "https://www.firecrawl.dev/",
+        "docs": "https://docs.firecrawl.dev/mcp-server/oauth"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/firecrawl",
+      "revision": "1bf70dc19df4feb9a6104baae0c6521e0a52ab77",
+      "tree": "1bf70dc19df4feb9a6104baae0c6521e0a52ab77",
+      "skills": [
+        "firecrawl"
+      ],
+      "servers": {
+        "firecrawl": "https://mcp.firecrawl.dev/v2/mcp-oauth"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.exa",
+      "name": "Exa",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Search the web with Exa.",
+      "category": "Developer tools",
+      "longDescription": "Search the web through Exa's hosted MCP server. You sign in with Exa in the browser.",
+      "links": {
+        "website": "https://exa.ai/",
+        "docs": "https://exa.ai/docs/get-started/exa-mcp"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/exa",
+      "revision": "0a559c891727f2d82f638388744cf3621901a998",
+      "tree": "0a559c891727f2d82f638388744cf3621901a998",
+      "skills": [
+        "exa"
+      ],
+      "servers": {
+        "exa": "https://mcp.exa.ai/mcp?login"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.tavily",
+      "name": "Tavily",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Search the web with Tavily.",
+      "category": "Developer tools",
+      "longDescription": "Search the web through Tavily's hosted MCP server. You sign in with Tavily in the browser.",
+      "links": {
+        "website": "https://tavily.com/",
+        "docs": "https://docs.tavily.com/documentation/mcp"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/tavily",
+      "revision": "0cae374e8dc30d00846ea09f9c04cab86f30dc6b",
+      "tree": "0cae374e8dc30d00846ea09f9c04cab86f30dc6b",
+      "skills": [
+        "tavily"
+      ],
+      "servers": {
+        "tavily": "https://mcp.tavily.com/mcp"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.sanity",
+      "name": "Sanity",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Work with Sanity content projects.",
+      "category": "Developer tools",
+      "longDescription": "Work with your Sanity content projects through Sanity's hosted MCP server. You sign in with Sanity in the browser.",
+      "links": {
+        "website": "https://www.sanity.io/",
+        "docs": "https://www.sanity.io/docs/ai/mcp-server"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/sanity",
+      "revision": "368bcfdd7c59000850719fcae6e3f35a3d188260",
+      "tree": "368bcfdd7c59000850719fcae6e3f35a3d188260",
+      "skills": [
+        "sanity"
+      ],
+      "servers": {
+        "sanity": "https://mcp.sanity.io"
+      },
+      "channel": "preview"
+    },
+    {
+      "id": "codeneter.cloudinary",
+      "name": "Cloudinary",
+      "publisher": "CodeNeter",
+      "version": "0.1.0",
+      "description": "Manage Cloudinary assets, metadata, and video.",
+      "category": "Developer tools",
+      "longDescription": "Manage Cloudinary assets, metadata, analysis, and video through Cloudinary's hosted MCP servers. You sign in with Cloudinary in the browser. MediaFlows uses separate API credentials and is not included.",
+      "links": {
+        "website": "https://cloudinary.com/"
+      },
+      "icon": "assets/logo.svg",
+      "source": "catalog:plugins/cloudinary",
+      "revision": "4d4cf9bd92cefed3d371c6aa0b646974aae7a874",
+      "tree": "4d4cf9bd92cefed3d371c6aa0b646974aae7a874",
+      "skills": [
+        "cloudinary"
+      ],
+      "servers": {
+        "assets": "https://asset-management.mcp.cloudinary.com/mcp",
+        "environment": "https://environment-config.mcp.cloudinary.com/mcp",
+        "metadata": "https://structured-metadata.mcp.cloudinary.com/mcp",
+        "analysis": "https://analysis.mcp.cloudinary.com/mcp",
+        "video": "https://video.mcp.cloudinary.com/mcp"
+      },
+      "channel": "preview"
+    }
+  ]
+}

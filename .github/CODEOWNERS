@@ -1,0 +1,3 @@
+# Every change needs a maintainer's review: listings, packages, the validator and CI alike.
+# GitHub enforces this only with a branch rule that requires review from code owners.
+* @Spafy

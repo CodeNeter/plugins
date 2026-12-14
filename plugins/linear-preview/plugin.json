@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "linear-preview",
+  "version": "0.1.0",
+  "description": "CodeNeter preview adapter for Linear's public remote MCP. Linear did not publish this package.",
+  "license": "MIT"
+}

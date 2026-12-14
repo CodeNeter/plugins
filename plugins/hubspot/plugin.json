@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hubspot",
+  "version": "0.1.0",
+  "description": "Use HubSpot's hosted MCP with a connector you create in HubSpot.",
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "framelink",
+  "version": "0.1.0",
+  "description": "Community Framelink server for Figma. It runs on this computer and is not Figma's hosted MCP.",
+  "license": "MIT"
+}

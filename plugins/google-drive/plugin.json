@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "google-drive",
+  "version": "0.1.0",
+  "description": "Read and change app-authorized files through Google's hosted Drive MCP server.",
+  "license": "MIT"
+}

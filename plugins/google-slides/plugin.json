@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "google-slides",
+  "version": "0.1.0",
+  "description": "Read and edit presentations through Google's hosted Slides MCP server.",
+  "license": "MIT"
+}
